@@ -4,6 +4,7 @@
       "commerce-endpoint": "https://na1-sandbox.api.commerce.adobe.com/5KCWo3ZqW6fofnGGmm4izR/graphql",
       "headers": {
         "cs": {
+          "AC-Environment-Id": "5KCWo3ZqW6fofnGGmm4izR",
           "AC-View-ID": "1dbd4797-65db-451c-b774-7b58c5506960",
           "AC-Source-Locale": "fr-FR"
         }
